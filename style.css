@@ -1,0 +1,48 @@
+body{
+    margin: 0; 
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #003566;
+    
+}
+
+.avatar{
+    width: 140px ;
+    height: 150px;
+    margin-top: 10px;
+    border-radius: 5px;
+   
+}
+.text-wrapper{
+    text-shadow: 2px 2px 5px #4f656d;
+}
+.img-wrapper{
+    transition: transform .2s;
+}
+.img-wrapper:hover{
+    transform: scale(1.2); 
+}
+.card{
+    display: flex;
+    justify-content: space-around;
+    margin: 100px auto; 
+    width: 500px;
+    padding: 20px;
+    background-color: #ffd166;
+    border-bottom: 10px solid #06d6a0;
+    border-radius: 5px;
+    color:#003566; 
+    box-shadow: 5px 10px 10px #06323b;
+    
+   
+}
+.card:hover{
+    background-color: #ef476f;
+    color: #ffd166;
+    border-bottom: 10px solid#118ab2;
+    
+    
+}
+
+
+
+
