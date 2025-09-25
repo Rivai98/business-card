@@ -31,7 +31,9 @@ body{
     border-bottom: 10px solid #06d6a0;
     border-radius: 5px;
     color:#003566; 
-    box-shadow: 5px 10px 10px #06323b;
+    box-shadow: 5px 8px 10px rgba(0, 0, 0, 0.5);
+    height: 200px;
+    
     
    
 }
@@ -44,5 +46,14 @@ body{
 }
 
 
-
-
+.links{
+    display: inline;
+    width: 50px;
+}
+.free{
+    display: flex;
+    flex-direction: row;
+    
+    
+   
+}
